@@ -19,7 +19,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [ ] Add a short link
   - [ ] List of links
   - [ ] Delete link
-  - [ ] Edit link
+  - [ ] Edit link destination and slug
   - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
 - [ ] Linkos API
   - [ ] Create user
@@ -27,25 +27,55 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [ ] Create a short link
 - [ ] Linkos link serving
   - [ ] Redirect short link
+  - [ ] Link to Redis
   - [ ] Send analytics to Kafka
 - [ ] Linkos worker consumer
   - [ ] Save analytics data to ClickHouse
 
 # Beta
-In the beta stage, the product would be ready to use but not for production environments.
+The product would be ready to use in the beta stage but not for production environments.
 - [ ] Production `docker-compose.yml` file
 - [ ] k8s Imperative & Declarative files
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
-- [ ] QR Customizer 
+- [ ] Linkos Dashboard
+  - [ ] General analytics in the dashboard
+  - [ ] Campaigns
+  - [ ] Custom Domains
+  - [ ] QR Customizer 
+  - [ ] Link options
+    - [ ] Private
+    - [ ] Expiration
+    - [ ] L redirect
+    - [ ] Plus page
+    - [ ] Webhooks
+    - [ ] Targeting device & Geo
+    - [ ] Tags
+    - [ ] Monitor | `boolean`
+    - [ ] UTM Builder
+    - [ ] Parameter passing | `boolean`
+  - [ ] CVS Importer 
+  - [ ] Tokens
+  - [ ] Backups
+- [ ] Linkos API
+  - [ ] Dashboard analytics 
+  - [ ] Campaigns
+  - [ ] Custom Domains
+  - [ ] QR Customizer 
+  - [ ] Link options
+    - Private, Expiration, L redirect, Plus page, Webhooks, Targeting device & Geo, Tags, Monitor, UTM Builder, Parameter,
+  - [ ] CVS Importer (to Kafka)
+  - [ ] Tokens
+  - [ ] Backups
+
+
+# Stable
 - [ ] Tests
   - [ ] Stress
   - [ ] Load
   - [ ] Unit
-
-# Stable
 - [ ] Helm chart
-
+- [ ] Project overview and checking for missing parts.
 
 # Notes
 Linkos RFC is open and can be found [here](<https://github.com/byawitz/linkos/issues/1>)
