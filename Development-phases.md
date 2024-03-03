@@ -40,6 +40,7 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Execute goal-oriented webhooks.
 - [ ] Linkos Dashboard
   - [ ] General analytics in the dashboard
+  - [ ] Password reset
   - [ ] Campaigns
   - [ ] Custom Domains
   - [ ] QR Customizer 
