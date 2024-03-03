@@ -11,9 +11,10 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] ClickHouse
   - [x] Redis
   - [x] Single cluster Kafka + KRaft
-  - [ ] Linkos endpoint
-  - [ ] Linkos consumer
-  - [ ] Linkos scheduler
+  - [x] Linkos endpoint
+  - [x] Linkos webhook consumer
+  - [x] Linkos analytics consumer
+  - [x] Linkos scheduler
 - [ ] Linkos Dashboard
   - [ ] Login
   - [ ] Add a short link
