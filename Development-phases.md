@@ -22,7 +22,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [ ] Login
   - [ ] Create a short link
 - [ ] Linkos Dashboard
-  - [ ] Login
+  - [ ] Token Login
   - [ ] Add a short link
   - [ ] List of links
   - [ ] Delete link
@@ -42,6 +42,7 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
 - [ ] Linkos Dashboard
+  - [ ] Appwrite Login 
   - [ ] General analytics in the dashboard
   - [ ] Password reset
   - [ ] Campaigns
