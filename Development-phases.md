@@ -38,7 +38,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
 - [ ] Production `docker-compose.yml` file
-- [ ] Level based access by role
+- [ ] Level-based access by role
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
 - [ ] Linkos Dashboard
@@ -72,7 +72,13 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Tokens
   - [ ] Backups
 - [ ] Adding documentation. 
-
+- [ ] `CORS` protection for API
+- [ ] Quick link add (also through the extension]
+- [ ] Chrome extension
+  - [ ] Default API, short link quick action, go to the dashboard
+  - [ ] All servers add a link by one and "go to dashboard" for each one
+  - [ ] Settings, adding server and set as default
+- [ ] Localize
 # Stable
 - [ ] Tests
   - [ ] Stress
