@@ -38,7 +38,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
 - [ ] Production `docker-compose.yml` file
-- [ ] k8s Imperative & Declarative files
+- [ ] Level based access by role
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
 - [ ] Linkos Dashboard
@@ -78,6 +78,7 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Stress
   - [ ] Load
   - [ ] Unit
+- [ ] k8s Imperative & Declarative files
 - [ ] Helm chart
 - [ ] Project overview and checking for missing parts.
 
