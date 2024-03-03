@@ -15,6 +15,12 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Linkos webhook consumer
   - [x] Linkos analytics consumer
   - [x] Linkos scheduler
+- [ ] Linkos API
+  - [ ] Token Middleware
+  - [ ] Appwrite Middleware
+  - [ ] Create user
+  - [ ] Login
+  - [ ] Create a short link
 - [ ] Linkos Dashboard
   - [ ] Login
   - [ ] Add a short link
@@ -22,10 +28,6 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [ ] Delete link
   - [ ] Edit link destination and slug
   - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
-- [ ] Linkos API
-  - [ ] Create user
-  - [ ] Login
-  - [ ] Create a short link
 - [ ] Linkos link serving
   - [ ] Redirect short link
   - [ ] Link to Redis
@@ -69,7 +71,7 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] CVS Importer (to Kafka)
   - [ ] Tokens
   - [ ] Backups
-
+- [ ] Adding documentation. 
 
 # Stable
 - [ ] Tests
