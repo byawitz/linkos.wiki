@@ -16,15 +16,15 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Linkos analytics consumer
   - [x] Linkos scheduler
 - [ ] Linkos API
-  - [ ] Token Middleware
+  - [x] Token Middleware
   - [ ] Appwrite Middleware
-  - [ ] Create user
-  - [ ] Login
+  - [x] Create a user
+  - [x] Token Login
   - [ ] Create a short link
 - [ ] Linkos Dashboard
-  - [ ] Token Login
+  - [x] Token Login
   - [ ] Add a short link
-  - [ ] List of links
+  - [x] List of links
   - [ ] Delete link
   - [ ] Edit link destination and slug
   - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
