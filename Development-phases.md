@@ -15,7 +15,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Linkos webhook consumer
   - [x] Linkos analytics consumer
   - [x] Linkos scheduler
-- [] Linkos API
+- [ ] Linkos API
   - [x] Token Middleware
   - [x] Create a user
   - [x] Token Login
@@ -30,8 +30,8 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [ ] Edit link destination and slug
   - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
 - [ ] Linkos link serving
-  - [ ] Redirect short link
-  - [ ] Link to Redis
+  - [x] Redirect short link
+  - [x] Link to Redis
   - [ ] Send analytics to Kafka
 - [ ] Linkos worker consumer
   - [ ] Save analytics data to ClickHouse
@@ -50,14 +50,14 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Custom Domains
   - [ ] QR Customizer 
   - [ ] Link options
-    - [ ] Private
-    - [ ] Expiration
-    - [ ] L redirect
-    - [ ] Plus page
+    - [x] Private
+    - [x] Expiration
+    - [x] L redirect
+    - [x] Plus page
     - [ ] Webhooks
     - [ ] Targeting device & Geo
     - [ ] Tags
-    - [ ] Monitor | `boolean`
+    - [x] Monitor
     - [ ] UTM Builder
     - [ ] Parameter passing | `boolean`
   - [ ] CVS Importer 
