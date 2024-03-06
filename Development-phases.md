@@ -65,6 +65,7 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] CVS Importer 
   - [ ] Tokens
   - [ ] Backups
+  - [ ] Realtime dashboard in the main dashboard page.
 - [ ] Linkos API
   - [ ] Dashboard analytics 
   - [ ] Appwrite Middleware
@@ -92,6 +93,7 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] k8s Imperative & Declarative files
 - [ ] Helm chart
 - [ ] Project overview and checking for missing parts.
-
+- [ ] Analytics Consumer
+  - [ ] Publish to a [`soketi`](https://docs.soketi.app/) channel so it will be available in the dashboard main screen realtime area.
 # Notes
 Linkos RFC is open and can be found [here](<https://github.com/byawitz/linkos/issues/1>)
