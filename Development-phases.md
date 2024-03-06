@@ -29,6 +29,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [ ] Delete link
   - [ ] Edit link destination and slug
   - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
+  - [ ] Move network requests into network helper.
 - [ ] Linkos link serving
   - [x] Redirect short link
   - [x] Link to Redis
