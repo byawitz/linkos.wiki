@@ -77,6 +77,8 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] CVS Importer (to Kafka)
   - [ ] Tokens
   - [ ] Backups
+- [ ] Analytics Consumer
+  - [ ] Publish to a [`soketi`](https://docs.soketi.app/) channel so it will be available in the dashboard main screen realtime area.
 - [ ] Adding documentation. 
 - [ ] `CORS` protection for API
 - [ ] Quick link add (also through the extension]
@@ -93,7 +95,6 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] k8s Imperative & Declarative files
 - [ ] Helm chart
 - [ ] Project overview and checking for missing parts.
-- [ ] Analytics Consumer
-  - [ ] Publish to a [`soketi`](https://docs.soketi.app/) channel so it will be available in the dashboard main screen realtime area.
+
 # Notes
 Linkos RFC is open and can be found [here](<https://github.com/byawitz/linkos/issues/1>)
