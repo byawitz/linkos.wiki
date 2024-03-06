@@ -31,12 +31,12 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Edit link destination and slug
   - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
   - [x] Move network requests into network helper.
-- [ ] Linkos link serving
+- [x] Linkos link serving
   - [x] Redirect short link
   - [x] Link to Redis
-  - [ ] Send analytics to Kafka
-- [ ] Linkos worker consumer
-  - [ ] Save analytics data to ClickHouse
+  - [x] Send analytics to Kafka
+- [x] Linkos worker consumer
+  - [x] Save analytics data to ClickHouse
 
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
