@@ -39,6 +39,9 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Save analytics data to ClickHouse
 - [ ] Database seeder for generating a huge amount of demo data.
 
+## ⍶ release
+- [ ] e2e tests
+- [ ] released at ______
 
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
