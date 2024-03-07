@@ -37,6 +37,8 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Send analytics to Kafka
 - [x] Linkos worker consumer
   - [x] Save analytics data to ClickHouse
+- [ ] Database seeder for generating a huge amount of demo data.
+
 
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
