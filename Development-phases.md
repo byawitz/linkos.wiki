@@ -23,13 +23,13 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Delete link
   - [x] Update link
   - [ ] Link page details
-- [ ] Linkos Dashboard
+- [x] Linkos Dashboard
   - [x] Token Login
   - [x] Add a short link
   - [x] List of links
   - [x] Delete link
   - [x] Edit link destination and slug
-  - [ ] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
+  - [x] Link page with analytics (clicks, QR scans, country, device, top 10 referrers)
   - [x] Move network requests into network helper.
 - [x] Linkos link serving
   - [x] Redirect short link
