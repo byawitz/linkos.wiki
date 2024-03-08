@@ -47,6 +47,8 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
 - [ ] Localize
+- [ ] Refactoring
+  - [ ] Going over `// TODO:`
 - [ ] Level-based access by role
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
