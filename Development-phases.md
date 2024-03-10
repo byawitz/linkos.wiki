@@ -40,7 +40,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 - [x] Linkos worker consumer
   - [x] Save analytics data to ClickHouse
 - [x] Database seeder for generating a huge amount of demo data.
-- [ ] Production `docker-compose.yml` file
+- [x] Production `docker-compose.yml` file
 
 ## ⍶ release
 - [ ] e2e tests
