@@ -23,10 +23,10 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Delete link
   - [x] Update link
   - [x] Link page details
-  - [ ] Appwrite Middleware
+  - [x] Appwrite Middleware
 - [x] Linkos Dashboard
   - [x] Token Login
-  - [ ] Appwrite Login 
+  - [x] Appwrite Login 
   - [x] Add a short link
   - [x] List of links
   - [x] Delete link
