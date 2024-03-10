@@ -23,8 +23,10 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Delete link
   - [x] Update link
   - [x] Link page details
+  - [ ] Appwrite Middleware
 - [x] Linkos Dashboard
   - [x] Token Login
+  - [ ] Appwrite Login 
   - [x] Add a short link
   - [x] List of links
   - [x] Delete link
@@ -37,7 +39,7 @@ The alpha stage will be focused on creating an MVP version of Linkos.
   - [x] Send analytics to Kafka
 - [x] Linkos worker consumer
   - [x] Save analytics data to ClickHouse
-- [ ] Database seeder for generating a huge amount of demo data.
+- [x] Database seeder for generating a huge amount of demo data.
 - [ ] Production `docker-compose.yml` file
 
 ## ⍶ release
@@ -53,7 +55,6 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
 - [ ] Linkos Dashboard
-  - [ ] Appwrite Login 
   - [ ] General analytics in the dashboard
   - [ ] Password reset
   - [ ] Campaigns
@@ -76,7 +77,6 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Realtime dashboard in the main dashboard page.
 - [ ] Linkos API
   - [ ] Dashboard analytics 
-  - [ ] Appwrite Middleware
   - [ ] Campaigns
   - [ ] Custom Domains
   - [ ] QR Customizer 
