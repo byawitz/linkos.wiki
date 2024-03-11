@@ -94,6 +94,7 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Default API, short link quick action, go to the dashboard
   - [ ] All servers add a link by one and "go to dashboard" for each one
   - [ ] Settings, adding server and set as default
+- [ ] Optimizing Linkos main `Dockerfile`
 
 
 ## β release
