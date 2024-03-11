@@ -43,8 +43,8 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 - [x] Production `docker-compose.yml` file
 
 ## ⍶ release
-- [ ] e2e tests
-- [ ] released at ______
+- [x] e2e tests
+- [x] released at 03/11/2024
 
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
