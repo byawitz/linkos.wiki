@@ -49,9 +49,11 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
 - [ ] Localize
+- [ ] Deciding on delete
 - [ ] Refactoring
   - [ ] Going over `// TODO:`
 - [ ] Level-based access by role
+  - [ ] 🧪 Test
 - [ ] Scheduler
   - [ ] Execute goal-oriented webhooks.
 - [ ] Linkos Dashboard
@@ -78,13 +80,18 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] Linkos API
   - [ ] Dashboard analytics 
   - [ ] Campaigns
+    - [ ] 🧪 Test
   - [ ] Custom Domains
   - [ ] QR Customizer 
   - [ ] Link options
     - Private, Expiration, L redirect, Plus page, Webhooks, Targeting device & Geo, Tags, Monitor, UTM Builder, Parameter,
+    - [ ] 🧪 Test
   - [ ] CVS Importer (to Kafka)
+    - [ ] 🧪 Test
   - [ ] Tokens
+    - [ ] 🧪 Test
   - [ ] Backups
+    - [ ] 🧪 Test
 - [ ] Analytics Consumer
   - [ ] Publish to a [`soketi`](https://docs.soketi.app/) channel so it will be available in the dashboard main screen realtime area.
 - [ ] Adding documentation. 
@@ -95,7 +102,6 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] All servers add a link by one and "go to dashboard" for each one
   - [ ] Settings, adding server and set as default
 - [ ] Optimizing Linkos main `Dockerfile`
-
 
 ## β release
 - [ ] e2e tests
