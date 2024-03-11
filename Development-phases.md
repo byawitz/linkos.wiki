@@ -2,7 +2,11 @@ Linkos (pronounced `/leenkos/`) deployment will be separated into three phases.
 
 _This page will get updated regularly so make sure to check it._
 
-# Alpha
+<details>
+<summary> 
+✅ Alpha
+</summary>
+
 The alpha stage will be focused on creating an MVP version of Linkos.
 - [x] Linkos main `Dockerfile`
 - [x] Development `docker-compose.yml` file
@@ -45,6 +49,9 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 ## ⍶ release
 - [x] e2e tests
 - [x] released at 03/11/2024
+</details>
+
+
 
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
