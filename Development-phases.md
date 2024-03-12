@@ -55,11 +55,12 @@ The alpha stage will be focused on creating an MVP version of Linkos.
 
 # Beta
 The product would be ready to use in the beta stage but not for production environments.
-- [ ] Redirect for home empty url.
-- [ ] Localize
-- [ ] Deciding on delete
-- [ ] Refactoring
+- [x] Redirect for home empty URL.
+- [x] 404 page
+- [x] Deciding on delete
+- [x] Refactoring
   - [ ] Going over `// TODO:`
+- [ ] Localize
 - [ ] Level-based access by role
   - [ ] 🧪 Test
 - [ ] Scheduler
