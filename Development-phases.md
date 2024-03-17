@@ -76,7 +76,7 @@ The product would be ready to use in the beta stage but not for production envir
     - [ ] Tags
     - [x] Monitor
     - [ ] UTM Builder
-    - [ ] Parameter passing | `boolean`
+    - [ ] Parameter passing
   - [ ] CVS Importer 
   - [ ] Tokens
   - [ ] Backups
@@ -88,7 +88,15 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Custom Domains
   - [ ] QR Customizer 
   - [ ] Link options
-    - Private, Expiration, L redirect, Plus page, Webhooks, Targeting device & Geo, Tags, Monitor, UTM Builder, Parameter,
+    - [ ] Private
+    - [ ] Expiration
+    - [ ] I redirect
+    - [ ] Plus page
+    - [ ] Webhooks
+    - [ ] Targeting device & Geo
+    - [ ] Tags
+    - [ ] Monitor
+    - [ ] Parameter passing
     - [ ] 🧪 Test
   - [ ] CVS Importer (to Kafka)
     - [ ] 🧪 Test
