@@ -89,7 +89,7 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] QR Customizer 
   - [ ] Link options
     - [x] Private
-    - [ ] Expiration
+    - [x] Expiration
     - [x] I redirect
     - [x] Plus page
     - [ ] Webhooks
