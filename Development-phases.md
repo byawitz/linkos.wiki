@@ -125,6 +125,7 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] released at ______
 
 # Stable
+- [ ] Redesign static pages (password, I, Plus, 404)
 - [ ] Tests
   - [ ] Stress
   - [ ] Load
