@@ -59,12 +59,7 @@ The product would be ready to use in the beta stage but not for production envir
 - [x] 404 page
 - [x] Deciding on delete
 - [x] Refactoring
-  - [ ] Going over `// TODO:`
-- [ ] Localize
-- [ ] Level-based access by role
-  - [ ] 🧪 Test
-- [ ] Scheduler
-  - [ ] Execute goal-oriented webhooks.
+- [x] Localize
 - [ ] Linkos Dashboard
   - [ ] General analytics in the dashboard
   - [ ] Password reset
@@ -101,6 +96,11 @@ The product would be ready to use in the beta stage but not for production envir
     - [ ] 🧪 Test
   - [ ] Backups
     - [ ] 🧪 Test
+- [ ] Going over `// TODO:`
+- [ ] Level-based access by role
+  - [ ] 🧪 Test
+- [ ] Scheduler
+  - [ ] Execute goal-oriented webhooks.
 - [ ] Analytics Consumer
   - [ ] Publish to a [`soketi`](https://docs.soketi.app/) channel so it will be available in the dashboard main screen realtime area.
 - [ ] Adding documentation. 
