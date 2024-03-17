@@ -88,15 +88,15 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Custom Domains
   - [ ] QR Customizer 
   - [ ] Link options
-    - [ ] Private
+    - [x] Private
     - [ ] Expiration
-    - [ ] I redirect
-    - [ ] Plus page
+    - [x] I redirect
+    - [x] Plus page
     - [ ] Webhooks
     - [ ] Targeting device & Geo
     - [ ] Tags
     - [ ] Monitor
-    - [ ] Parameter passing
+    - [x] Parameter passing
     - [ ] 🧪 Test
   - [ ] CVS Importer (to Kafka)
     - [ ] 🧪 Test
@@ -125,6 +125,7 @@ The product would be ready to use in the beta stage but not for production envir
 - [ ] released at ______
 
 # Stable
+- [ ] Rate limiter (also for password)
 - [ ] Redesign static pages (password, I, Plus, 404)
 - [ ] Tests
   - [ ] Stress
