@@ -83,8 +83,8 @@ The product would be ready to use in the beta stage but not for production envir
   - [ ] Realtime dashboard in the main dashboard page.
 - [ ] Linkos API
   - [ ] Dashboard analytics 
-  - [ ] Campaigns
-    - [ ] 🧪 Test
+  - [x] Campaigns
+    - [x] 🧪 Test
   - [ ] Custom Domains
   - [ ] QR Customizer 
   - [ ] Link options
